@@ -1,0 +1,24 @@
+import numpy as np
+
+# Take input from user
+numbers = list(map(int, input("Enter numbers separated by space: ").split()))
+
+# Create NumPy array
+arr = np.array(numbers)
+
+# Display results
+print("\nArray:", arr)
+print("Sum:", np.sum(arr))
+print("Mean:", np.mean(arr))
+print("Maximum:", np.max(arr))
+print("Minimum:", np.min(arr))
+print("Square:", arr ** 2)
+print("Addition (+10):", arr + 10)
+print("Multiplication (*2):", arr * 2)
+
+# Accessing elements
+print("First element:", arr[0])
+print("Last element:", arr[-1])
+
+# Slicing
+print("First three elements:", arr[:3])
